@@ -21,3 +21,8 @@ De eerdere "Model10"-dienst is uitgefaseerd. De beweringen die deze README daaro
 meer, en niets op de site hangt ervan af.
 
 Contact: https://saikou.tech
+
+
+## Licentie
+
+Open source onder de [Apache License 2.0](LICENSE) — zie ook [NOTICE](NOTICE). De juridische en privacy-uitleg staat op https://saikou.tech/legal.html. Geleverd "zoals het is", zonder garantie.
